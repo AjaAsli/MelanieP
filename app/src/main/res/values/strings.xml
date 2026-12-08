@@ -1,0 +1,6 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources>
+    <string name="app_name">Melanie Ecosystem</string>
+    <string name="notification_channel_service">Ecosystem Background Service</string>
+    <string name="notification_channel_transfers">File Transfers &amp; Alerts</string>
+</resources>

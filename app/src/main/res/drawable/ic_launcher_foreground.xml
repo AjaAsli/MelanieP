@@ -1,0 +1,21 @@
+<?xml version="1.0" encoding="utf-8"?>
+<vector xmlns:android="http://schemas.android.com/apk/res/android"
+    android:width="108dp"
+    android:height="108dp"
+    android:viewportWidth="108"
+    android:viewportHeight="108">
+    <!-- Interconnected nodes representing Melanie Ecosystem -->
+    <path
+        android:strokeColor="#38BDF8"
+        android:strokeWidth="4"
+        android:strokeLineCap="round"
+        android:pathData="M34,42 L54,30 L74,42 L74,66 L54,78 L34,66 Z" />
+    <path
+        android:strokeColor="#60A5FA"
+        android:strokeWidth="3.5"
+        android:strokeLineCap="round"
+        android:pathData="M34,42 L54,54 L74,42 M54,54 L54,78" />
+    <path
+        android:fillColor="#F8FAFC"
+        android:pathData="M54,25a5,5 0 1,0 0,10a5,5 0 1,0 0,-10zM34,37a5,5 0 1,0 0,10a5,5 0 1,0 0,-10zM74,37a5,5 0 1,0 0,10a5,5 0 1,0 0,-10zM54,49a5,5 0 1,0 0,10a5,5 0 1,0 0,-10zM34,61a5,5 0 1,0 0,10a5,5 0 1,0 0,-10zM74,61a5,5 0 1,0 0,10a5,5 0 1,0 0,-10zM54,73a5,5 0 1,0 0,10a5,5 0 1,0 0,-10z" />
+</vector>
